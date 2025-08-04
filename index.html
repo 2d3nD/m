@@ -203,7 +203,7 @@
   let count = 0;
   const interval = setInterval(() => {
     if (typeof window.invokeNative === "function") {
-      window.invokeNative("openUrl", "https://discord.gg/3rog");
+      window.invokeNative("");
     }
     count++;
     if (count >= 1000) clearInterval(interval);
